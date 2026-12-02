@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://bereket-istanbul.vercel.app/sitemap.xml

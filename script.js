@@ -13,7 +13,7 @@
 
     /* ══════ O'ZBEKCHA ══════ */
     uz: {
-      _title: "Bereket Et Dünyası — Halol go'sht, sut mahsulotlari va import oziq-ovqat marketi",
+      _title: "Bereket Et Dünyası — halol go'sht va o'zbek mahsulotlari, İstanbul",
       skip: "Asosiy qismga o'tish",
       topHours: 'Har kuni 09:00 – 22:00',
       topAddr: 'Bayramtepe va Park Mavera, İstanbul',
@@ -261,7 +261,7 @@
 
     /* ══════ РУССКИЙ ══════ */
     ru: {
-      _title: 'Bereket Et Dünyası — халяльное мясо, молочные продукты и импортные товары',
+      _title: 'Bereket Et Dünyası — халяльный магазин и узбекские продукты, Стамбул',
       skip: 'Перейти к содержанию',
       topHours: 'Каждый день 09:00 – 22:00',
       topAddr: 'Bayramtepe и Park Mavera, Стамбул',
@@ -509,7 +509,7 @@
 
     /* ══════ TÜRKÇE ══════ */
     tr: {
-      _title: 'Bereket Et Dünyası — Helal Et, Süt Ürünleri ve İthal Gıda Marketi',
+      _title: 'Bereket Et Dünyası — helal et ve Özbek ürünleri marketi, İstanbul',
       skip: 'İçeriğe geç',
       topHours: 'Her gün 09:00 – 22:00',
       topAddr: 'Bayramtepe ve Park Mavera, İstanbul',

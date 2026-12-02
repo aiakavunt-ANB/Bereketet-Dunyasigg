@@ -729,7 +729,7 @@ a.ctc:hover{transform:translateX(4px);border-color:#cdd6ee;box-shadow:var(--sh-s
 /* ───────── which blocks belong to which brand ───────── */
 html[data-brand="et"]     [data-only="mavera"],
 html[data-brand="mavera"] [data-only="et"],
-html:not([data-brand])    [data-only]{display:none!important}
+html:not([data-brand])    [data-only="mavera"]{display:none!important}
 
 /* ───────── Bereket Mavera palette ───────── */
 html[data-brand="mavera"]{
