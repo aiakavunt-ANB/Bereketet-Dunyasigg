@@ -1,0 +1,39 @@
+# ── OS ──
+.DS_Store
+Thumbs.db
+desktop.ini
+*~
+
+# ── muharrir / IDE ──
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ── Claude Code / lokal sozlamalar ──
+.claude/
+.claude-*/
+*.local.json
+
+# ── maxfiy ma'lumotlar (hech qachon commit qilinmasin) ──
+.env
+.env.*
+*.pem
+*.key
+*.p12
+secrets.*
+credentials.*
+
+# ── build / bog'liqliklar ──
+node_modules/
+dist/
+build/
+.cache/
+*.log
+npm-debug.log*
+
+# ── vaqtinchalik ──
+tmp/
+temp/
+*.bak
+*.orig
